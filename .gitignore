@@ -1,0 +1,49 @@
+# ── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ── Virtual environments ─────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Distribution / packaging ─────────────────────────────
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ── Jupyter Notebook ─────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── ML model artefacts (large binaries) ─────────────────
+# Uncomment if you don't want to track the trained model
+# Models/stock_dl_model.h5
+# Website/stock_dl_model.h5
+
+# ── Generated / cached data ──────────────────────────────
+Website/static/*.png
+Website/static/*.jpg
+Website/static/*.csv
+Website/Google_stock_data.csv
+
+# ── Environment & secrets ────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── IDE / editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────
+*.log
+logs/
